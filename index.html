@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortofolio - Fakhri Afkar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm bg-white">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-rose" href="#home">Ary<span>Dev</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#karya">Karya</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#media">Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#informasi">Informasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 text-start">
+                    <h1 class="display-2 fw-bold text-dark mb-4">Hallo, Welcome To My<span class="text-premium">Portofolio</span>.</h1>
+                    <p class="lead text-secondary mb-5 fs-4">Membangun pengalaman digital yang kreatif, responsif, fungsionalitas dan estetika modern untuk solusi masa depan.</p>
+                    <div class="d-flex gap-3">
+                        <a class="btn btn-premium btn-lg rounded-pill px-5 shadow-lg" href="#karya">Lihat Project <i class="bi bi-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profile" class="section-padding bg-soft">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Profile</h2>
+            
+            <div class="row g-4 mt-2">
+                <div class="col-lg-4">
+                    <div class="card-3d profile-main-card p-4 h-100 shadow-lg text-center d-flex flex-column">
+                        <div class="profile-image-container mt-4 mb-1">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#modalFoto">
+                                <img src="fotoprofile.jpg" alt="Fakhri" class="rounded-circle border border-4 border-white shadow hover-zoom" width="150" height="150" style="object-fit: cover;">
+                            </a>
+                        </div>
+                        
+                        <h3 class="fw-bold mt-3 mb-1">Mochammad Fakhri Afkar</h3>
+                        <h6 class="fw-bold mb-0">Sistem Informasi</h6>
+                        <br>
+                        <div class="info-grid">
+                            <div class="info-item-box">
+                                <i class="bi bi-card-text"></i>
+                                <small class="d-block text-muted">NIM</small>
+                                <strong>251011700743</strong>
+                            </div>
+                            <div class="info-item-box mt-3">
+                                <i class="bi bi-journal-bookmark"></i>
+                                <small class="d-block text-muted">Kelas</small>
+                                <strong>01SIFP012</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-md-7">
+                            <div class="card-3d p-4 shadow-sm content-card h-100 border-top border-premium border-4">
+                                <h4 class="fw-bold mb-4 d-flex align-items-center">
+                                    <i class="bi bi-mortarboard-fill text-premium me-3 fs-3"></i>
+                                    Pendidikan
+                                </h4>
+                                <div class="education-grid">
+                                    <div class="edu-item mb-3">
+                                        <span class="year-badge">2025 - Sekarang</span>
+                                        <h6 class="fw-bold mb-0">Universitas Pamulang</h6>
+                                        <p class="small text-muted mb-0">S1 Sistem Informasi - Rekayasa Perangkat Lunak</p>
+                                    </div>
+                                    <div class="edu-item">
+                                        <span class="year-badge">2022 - 2025</span>
+                                        <h6 class="fw-bold mb-0">SMK Tunas Media (RPL)</h6>
+                                        <p class="small text-muted mb-0">Membuat project berbasis Web dasar (Laravel/PHP) dan Desktop (Java).</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-5">
+                            <div class="card-3d p-4 shadow-sm content-card h-100 border-top border-premium border-4">
+                                <h4 class="fw-bold mb-4 d-flex align-items-center">
+                                    <i class="bi bi-briefcase-fill text-premium me-3 fs-3"></i>
+                                    Pengalaman
+                                </h4>
+                                <div class="work-experience">
+                                    <div class="work-item mb-4 pb-3 border-bottom border-light">
+                                        <h6 class="fw-bold mb-0 small">Junior Programmer (PKL)</h6>
+                                        <p class="small text-muted mb-2">Feb 2024 - April 2024</p>
+                                        <div class="p-2 bg-light rounded shadow-sm">
+                                            <p class="small mb-0 text-dark italic" style="font-size: 0.85rem;">
+                                                Membuat aplikasi konsultan perizinan berbasis web.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="work-item">
+                                        <h6 class="fw-bold mb-0 small">Web Developer (TA)</h6>
+                                        <p class="small text-muted mb-2">Agust 2024 - Nov 2024</p>
+                                        <div class="p-2 bg-light rounded shadow-sm">
+                                            <p class="small mb-0 text-dark italic" style="font-size: 0.85rem;">
+                                                Membuat aplikasi Real Estate pemasaran perumahan berbasis web.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card-3d p-4 shadow-sm content-card h-100">
+                                <h5 class="fw-bold mb-4 border-bottom pb-2">Keahlian Utama</h5>
+                                <div class="row g-2">
+                                    <div class="col-6">UI/UX Design</div>
+                                    <div class="col-6">Web Development</div>
+                                    <div class="col-6">MySql</div>
+                                    <div class="col-6">Java</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card-3d p-4 shadow-sm content-card h-100 bg-premium text-white">
+                                <h5 class="fw-bold mb-3 text-white">Kontak</h5>
+                                <div class="contact-pill mb-2 small d-flex align-items-center">
+                                    <i class="bi bi-envelope-at me-2"></i>
+                                    <span>Fakhri@gmail.com</span>
+                                </div>
+                                <div class="contact-pill mb-3 small d-flex align-items-center">
+                                    <i class="bi bi-geo-alt me-2"></i>
+                                    <span>Sawangan, Depok</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalFoto" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body text-center p-0">
+                    <button type="button" class="btn-close btn-close-white mb-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <img src="fotoprofile.jpg" class="img-fluid rounded-4 shadow-lg" alt="Foto Profil Full">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="karya" class="section-padding">
+        <div class="container text-center">
+            <h2 class="section-title mb-5">Karya & Project</h2>
+            <div class="row g-5">
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject1">
+                            <img src="assets/project/p4diskon1.jpg" class="img-fluid" alt="Website Portofolio">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">POINT OF SALE</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject2">
+                            <img src="assets/project/RealEstate-PerumahanGBI_TA.jpg" class="img-fluid" alt="Tugas Pemrograman">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">Real Estate Perumahan</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject3">
+                            <img src="assets/project/JasaPerizinanGedung.jpg" class="img-fluid" alt="Website Portofolio">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">Jasa Perizinan PBG/SLF</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject4">
+                            <img src="assets/project/perpustal1.png" class="img-fluid" alt="Website Portofolio">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">PERPUSTAKAAN DIGITAL</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject5">
+                            <img src="assets/project/E-Commerce.jpg" class="img-fluid" alt="Website Portofolio">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">E-Commerce</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-0 overflow-hidden">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#modalProject6">
+                            <img src="assets/project/JAVA_SPP.jpg" class="img-fluid" alt="Website Portofolio">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="mt-2">System Pembayaran SPP</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject1" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i> Web POINT OF SALE
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body p-0">
+                        <div class="p-4">
+                            <img src="assets/project/p4diskon1.jpg" class="img-fluid rounded-4 shadow w-100 mb-4" alt="Detail Project">
+                            <p class="text-muted mb-0 leading-relaxed mt-3">
+                                Web Kasir Mengelola produk pada toko, MiniMarket, yang melakukan transaksi dan cetak struk.
+                            </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject2" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i> Real Estate Perumahan
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="assets/project/RealEstate-PerumahanGBI_TA.jpg" class="img-fluid rounded" alt="Detail Project">
+                        <p class="text-muted mb-0 leading-relaxed mt-3">
+                            Website pemasaran Green Bintaro Indah. Data penjualan, fasilitas, promo, dan grafik.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject3" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i>Jasa Perizinan PBG/SLF
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="assets/project/JasaPerizinanGedung.jpg" class="img-fluid rounded" alt="Detail Project">
+                         <p class="text-muted mb-0 leading-relaxed mt-3">
+                            Website Perizinan DI PT Pakar PBG/SLF untuk memantau timeline project perizinan gedung.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject4" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                 <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i>PERPUSTAKAAN DIGITAL
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="assets/project/perpustal1.png" class="img-fluid rounded" alt="Detail Project">
+                        <p class="text-muted mb-0 leading-relaxed mt-3">
+                            Web Perpustakaan Digital dengan fitur peminjaman, pengembalian, dan manajemen buku.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject5" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                 <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i>E-Commerce
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="assets/project/E-Commerce.jpg" class="img-fluid rounded" alt="Detail Project">
+                        <p class="text-muted mb-0 leading-relaxed mt-3">
+                            Website Penjualan Pemasaran Produk herbal Dari HNI.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalProject6" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                 <div class="modal-content border-0 shadow-lg" style="border-radius: 24px; overflow: hidden;">
+                    
+                    <div class="modal-header bg-dark text-white border-0 py-4 px-4">
+                        <h5 class="modal-title fw-bold fs-3">
+                            <i class="bi bi-laptop me-2"></i>System Pembayaran SPP
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <img src="assets/project/JAVA_SPP.jpg" class="img-fluid rounded" alt="Detail Project">
+                        <p class="text-muted mb-0 leading-relaxed mt-3">
+                            Website dengan 3 role yaitu admin, petugas dan siswa untuk mengelola data pembayaran spp.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="media" class="section-padding bg-soft">
+        <div class="container">
+            <div class="text-center mb-0">
+                <h2 class="section-title d-inline-block position-relative">Media</h2>
+            </div>
+
+            <div class="d-flex justify-content-center">
+                <ul class="nav nav-pills mb-5 p-2 bg-white shadow-sm rounded-pill justify-content-center" id="mediaTab" role="tablist" style="border: 1px solid #eee;">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active rounded-pill px-4 fw-bold" id="video-tab" data-bs-toggle="tab" data-bs-target="#video-page" type="button" role="tab">
+                            <i class="bi bi-play-circle me-2"></i>Video
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link rounded-pill px-4 fw-bold" id="audio-tab" data-bs-toggle="tab" data-bs-target="#audio-page" type="button" role="tab">
+                            <i class="bi bi-mic me-2"></i>Audio
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link rounded-pill px-4 fw-bold" id="pdf-tab" data-bs-toggle="tab" data-bs-target="#pdf-page" type="button" role="tab">
+                            <i class="bi bi-file-earmark-pdf me-2"></i>Dokumen
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link rounded-pill px-4 fw-bold" id="gallery-tab" data-bs-toggle="tab" data-bs-target="#gallery-page" type="button" role="tab">
+                            <i class="bi bi-images me-2"></i>Galeri
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="tab-content mt-2" id="mediaTabContent">
+                <div class="tab-pane fade show active" id="video-page" role="tabpanel">
+                    <div class="card-3d p-3 bg-white shadow-lg mx-auto" style="max-width: 850px; border-radius: 25px;">
+                        
+                        <div class="p-3 text-center">
+                            <h5 class="fw-bold text-premium mb-3">
+                                <i class="bi bi-youtube text-danger me-2"></i>Video Demo Web Real Estate
+                            </h5>
+                        </div>
+                        <div class="ratio ratio-16x9 shadow-sm" style="border-radius: 20px; overflow: hidden; border: 1px solid #f1f5f9;">
+                            <iframe 
+                                src="https://www.youtube.com/embed/_C0_FsrqW14?si=5XxCQQqr4u3ZUu0-" 
+                                title="YouTube video player" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                referrerpolicy="strict-origin-when-cross-origin" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="audio-page" role="tabpanel">
+                    <div class="card-3d p-5 bg-white shadow-lg mx-auto text-center" style="max-width: 600px; border-radius: 25px; border-bottom: 5px solid var(--premium);">
+                        <div class="mb-4">
+                            <i class="bi bi-music-note-beamed display-1 text-premium opacity-25"></i>
+                        </div>
+                        <h5 class="mb-4 text-premium fw-bold">Audio Vibe Coding</h5>
+                        <audio controls class="w-100">
+                            <source src="assets/media/I HATE VIBE CODING. - WPU.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="pdf-page" role="tabpanel">
+                    <div class="card-3d p-3 bg-white shadow-lg mx-auto" style="max-width: 1000px; border-radius: 20px;">
+                        <div class="d-flex justify-content-between align-items-center mb-3 px-3">
+                            <h5 class="mb-0 text-premium fw-bold">Viewer Dokumen Resmi</h5>
+                            <a href="assets/media/CV.pdf" target="_blank" class="btn btn-premium btn-sm rounded-pill px-3">Buka Fullscreen</a>
+                        </div>
+                        <div class="ratio ratio-16x9 border rounded overflow-hidden">
+                            <iframe src="assets/media/CV.pdf" class="w-100 h-100"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="gallery-page" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/image.png" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto1" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/pkl5.jpg" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto2" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/sertifikat1.png" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto3" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/sertifikat2.png" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto4" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/sertifikat3.png" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto5" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="gallery-item card-3d p-0 overflow-hidden shadow-sm border-0" style="border-radius: 15px;">
+                                <img src="assets/media/aftersidangpkl.png" class="img-fluid w-100 h-100 hover-zoom" data-bs-toggle="modal" data-bs-target="#modalFoto6" style="cursor: pointer; object-fit: cover; min-height: 250px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="modalFoto1" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/image.png" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="modalFoto2" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/pkl5.jpg" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="modalFoto3" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/sertifikat1.png" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="modalFoto4" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/sertifikat2.png" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="modalFoto5" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/sertifikat3.png" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal fade" id="modalFoto6" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0 shadow-none">
+                        <div class="modal-body p-0 text-end">
+                            <button type="button" class="btn-close btn-close-white mb-2 shadow-none" data-bs-dismiss="modal"></button>
+                            <img src="assets/media/aftersidangpkl.png" class="img-fluid rounded-4 shadow-2xl w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section id="informasi" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Informasi & Layanan</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="row g-3 h-100">
+                        <div class="col-6 col-lg-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0 text-center h-100 d-flex flex-column justify-content-center">
+                                <h2 class="fw-bold text-premium mb-1">5+</h2>
+                                <p class="mb-0 text-muted small fw-bold">Proyek Selesai</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0 text-center h-100 d-flex flex-column justify-content-center">
+                                <h2 class="fw-bold text-premium mb-1">3+</h2>
+                                <p class="mb-0 text-muted small fw-bold">Klien Puas</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0 text-center h-100 d-flex flex-column justify-content-center">
+                                <h2 class="fw-bold text-premium mb-1">1</h2>
+                                <p class="mb-0 text-muted small fw-bold">Tahun Pengalaman</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0 text-center h-100 d-flex flex-column justify-content-center">
+                                <h2 class="fw-bold text-premium mb-1">100%</h2>
+                                <p class="mb-0 text-muted small fw-bold">Kepuasan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="row g-4 h-100">
+                        <div class="col-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0">
+                                <h4 class="fw-bold mb-4 text-premium d-flex align-items-center">
+                                    <i class="bi bi-graph-up-arrow me-3"></i> Timeline Perkembangan
+                                </h4>
+                                <div class="timeline ps-4 border-start border-premium border-3">
+                                    <div class="mb-4 position-relative">
+                                        <div class="dot bg-premium shadow-sm"></div>
+                                        <h5 class="mb-1 fw-bold text-premium">2025 - Sekarang</h5>
+                                        <p class="text-muted mb-0">Pendidikan Sistem Informasi</p>
+                                    </div>
+                                    <div class="mb-4 position-relative">
+                                        <div class="dot bg-premium shadow-sm"></div>
+                                        <h5 class="mb-1 fw-bold text-premium">2024-2025</h5>
+                                        <p class="text-muted mb-0">Junior Programmer (Intern)</p>
+                                    </div>
+                                    <div class="mb-4 position-relative">
+                                        <div class="dot bg-premium shadow-sm"></div>
+                                        <h5 class="mb-1 fw-bold text-premium">2022 - 2025</h5>
+                                        <p class="text-muted mb-0">Pendidikan Rekayasa Perangkat Lunak</p>
+                                    </div>
+                                    <div class="mb-4 position-relative">
+                                        <div class="dot bg-premium shadow-sm"></div>
+                                        <h5 class="mb-1 fw-bold text-premium">2019</h5>
+                                        <p class="text-muted mb-0">Awal Mulai Coding</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="card-3d p-4 bg-white shadow-sm border-0">
+                                <h4 class="fw-bold mb-4 text-premium d-flex align-items-center">
+                                    <i class="bi bi-patch-question me-3"></i> Pertanyaan Umum
+                                </h4>
+                                <div class="accordion accordion-flush rounded-3 overflow-hidden border" id="faqA">
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header">
+                                            <button class="accordion-button fs-5 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                                                Berapa lama pengerjaan satu proyek?
+                                            </button>
+                                        </h2>
+                                        <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faqA">
+                                            <div class="accordion-body text-dark fs-6">
+                                                Waktu pengerjaan bervariasi. Landing Page biasanya 3-5 hari, sedangkan Web App/Sistem Kasir membutuhkan 2-4 minggu tergantung kompleksitas.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header">
+                                            <button class="accordion-button collapsed fs-5 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                                                Apakah saya mendapatkan Source Code?
+                                            </button>
+                                        </h2>
+                                        <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqA">
+                                            <div class="accordion-body text-dark fs-6">
+                                               Ya, tentu saja. Untuk paket Web App dan Custom System, Anda akan mendapatkan full source code dan database yang bisa dikembangkan sendiri.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header">
+                                            <button class="accordion-button collapsed fs-5 fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                                               Apakah ada garansi jika terjadi error?
+                                            </button>
+                                        </h2>
+                                        <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqA">
+                                            <div class="accordion-body text-dark fs-6">
+                                              Saya memberikan garansi perbaikan bug/error gratis selama 1 bulan setelah proyek diserahterimakan.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <br><br><br>
+            
+            <h3 class="section-title text-center mb-5">Pilihan Paket Layanan</h3>
+            <div class="row g-4 align-items-center"> <div class="col-md-4">
+                    <div class="card-3d p-4 border-0 shadow-sm text-center bg-white" style="border-radius: 25px;">
+                        <div class="mb-3">
+                            <span class="badge bg-secondary rounded-pill px-3 py-2">Standard</span>
+                        </div>
+                        <h4 class="fw-bold text-dark">Web Landing Page</h4>
+                        <div class="my-4">
+                            <span class="fs-4 fw-bold text-muted">Rp</span>
+                            <span class="display-5 fw-extrabold text-premium">200</span>
+                            <span class="text-muted">rb</span>
+                        </div>
+                        <ul class="list-unstyled text-start mb-5 px-3">
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Single Page Website
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Responsif Mobile
+                            </li>
+                            <li class="mb-3 d-flex align-items-center text-muted opacity-50">
+                                <i class="bi bi-x-circle-fill text-danger me-3"></i> Free Domain
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-premium w-100 rounded-pill py-2 fw-bold">Pilih Paket</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-5 border-premium border-2 shadow-lg text-center bg-white position-relative" style="border-radius: 30px; transform: scale(1.05); z-index: 10;">
+                        <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-premium px-4 py-2 shadow-sm">
+                            PALING POPULER
+                        </span>
+                        
+                        <div class="mb-3">
+                            <span class="badge bg-premium-light text-premium rounded-pill px-3 py-2">Recommended</span>
+                        </div>
+                        <h3 class="fw-bold text-premium">Web App Standard</h3>
+                        <div class="my-4">
+                            <span class="fs-3 fw-bold text-premium">Rp</span>
+                            <span class="display-4 fw-extrabold text-premium">500</span>
+                            <span class="fs-4 fw-bold text-premium">Rb</span>
+                        </div>
+                        <ul class="list-unstyled text-start mb-5 px-3">
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Multi Page + Admin Panel
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>  Database MySQL
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>  Fitur CRUD Lengkap
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>  Free Maintenance 1 Bulan
+                            </li>
+                            <li class="mb-3 d-flex align-items-center text-muted opacity-50">
+                                <i class="bi bi-x-circle-fill text-danger me-3"></i> Free Domain
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-premium w-100 rounded-pill py-3 fw-bold shadow text-white">Ambil Paket Sekarang</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-3d p-4 border-0 shadow-sm text-center bg-white" style="border-radius: 25px;">
+                        <div class="mb-3">
+                            <span class="badge bg-secondary rounded-pill px-3 py-2">Custom System</span>
+                        </div>
+                        <div class="my-4">
+                            <span class="display-5 fw-extrabold text-premium">Negosiasi</span>
+                        </div>
+                        <ul class="list-unstyled text-start mb-5 px-3">
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Desain Eksklusif
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Free Request Aset
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i> Free Revisi
+                            </li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-premium w-100 rounded-pill py-2 fw-bold">Pilih Paket</a>
+                    </div>
+                </div>
+
+            </div>
+    </section>
+
+    <section id="kontak" class="section-padding bg-soft">
+        <div class="container">
+            <div class="text-center mb-1">
+                <h2 class="section-title">Kontak</h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5">
+                    <div class="card-3d p-4 h-100 bg-white border-0 shadow-sm">
+                        <h4 class="fw-bold text-premium mb-4">Info Kontak</h4>
+                        
+                        <div class="contact-details mb-4">
+                            <div class="d-flex align-items-center mb-3 p-3 bg-light rounded-4" style="border-radius: 12px;">
+                                <i class="bi bi-geo-alt-fill text-premium fs-3 me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Alamat</small>
+                                    <span class="fw-bold">Jl. Abdul Wahab</span>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3 p-3 bg-light rounded-4" style="border-radius: 12px;">
+                                <i class="bi bi-envelope-fill text-premium fs-3 me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">Email</small>
+                                    <span class="fw-bold">Fakhri@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3 p-3 bg-light rounded-4" style="border-radius: 12px;">
+                                <i class="bi bi-whatsapp text-premium fs-3 me-3"></i>
+                                <div>
+                                    <small class="text-muted d-block">WhatsApp</small>
+                                    <span class="fw-bold">0812-3456-1111</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <h6 class="fw-bold text-premium mb-3">Media Sosial</h6>
+                        <div class="d-flex gap-2 mb-4">
+                            <a href="#" class="btn btn-outline-rose rounded-circle"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="btn btn-outline-rose rounded-circle"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-rose rounded-circle"><i class="bi bi-x"></i></a>
+                            <a href="#" class="btn btn-outline-rose rounded-circle"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="btn btn-outline-rose rounded-circle"><i class="bi bi-github"></i></a>
+
+                        </div>
+
+                        <div class="rounded-4 overflow-hidden shadow-sm border" style="height: 250px;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63439.52266424543!2d106.72676147652913!3d-6.397846061670755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e8d8d42175d7%3A0x94a2a913944d3643!2sSawangan%2C%20Depok%20City%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1767437132414!5m2!1sen!2sid" class="w-100 h-100" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="card-3d p-4 h-100 bg-white border-0 shadow-sm">
+                        <div class="mb-4">
+                            <h4 class="fw-bold text-premium">Kirim Pesan</h4>
+                            <p class="text-muted small">Jika anda minat silakan hubungi saya atau sekadar bertanya. 😄</p>
+                        </div>
+
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6" style="border-radius: 12px;">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" id="senderName" class="form-control bg-light border-0" placeholder="Nama Lengkap" required>
+                                        <label for="senderName">Nama Lengkap</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6" style="border-radius: 12px;">
+                                    <div class="form-floating mb-3">
+                                        <input type="email" id="senderEmail" class="form-control bg-light border-0" placeholder="Alamat Email" required>
+                                        <label for="senderEmail">Alamat Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12" style="border-radius: 12px;">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" id="senderSubject" class="form-control bg-light border-0" placeholder="Subjek" required>
+                                        <label for="senderSubject">Subjek</label>
+                                    </div>
+                                </div>
+                                <div class="col-12" style="border-radius: 12px;">
+                                    <div class="form-floating mb-4">
+                                        <textarea id="senderMessage" class="form-control bg-light border-0" style="height: 150px" placeholder="Tulis pesan anda di sini..." required></textarea>
+                                        <label for="senderMessage">Tulis pesan anda di sini...</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-end" >
+                                    <button type="submit" class="btn btn-premium btn-lg rounded-pill px-5 py-3 shadow w-100 w-md-auto">
+                                        Kirim Pesan Sekarang <i class="bi bi-send-fill ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div id="messageOutputContainer" class="mt-4 p-4 rounded-4 bg-light border-start border-premium border-4 shadow-sm" style="border-radius: 12px;">
+                            <h6 class="fw-bold mb-3"><i class="bi bi-chat-left-dots-fill me-2 text-premium"></i>Pesan Terakhir Terkirim:</h6>
+                            <div id="messageList">
+                                <p class="text-muted small italic mb-0">Antrean pesan Anda akan muncul di sini secara otomatis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white text-dark text-center py-4">
+        <p class="mb-0 fs-5">© 2026 Mochammad Fakhri Afkar</p>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="fungsibtn.js"></script>
+</body>
+</html>

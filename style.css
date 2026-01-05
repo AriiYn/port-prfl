@@ -1,0 +1,288 @@
+/* Konfigurasi Warna & Font Elegan */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+:root {
+    /* Palet warna laki-laki elegan: Deep Navy & Slate */
+    --premium: #1e293b; /* Slate Blue Dark */
+    --premium-light: #334155;
+    --accent: #0f172a;
+    --soft-bg: #f8fafc;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-main);
+    line-height: 1.8; /* Lebih renggang agar mudah dibaca lansia */
+    background-color: #fff;
+    scroll-behavior: smooth;
+    /* Font size optimal untuk lansia */
+    font-size: 1.2rem;
+}
+
+/* Helper Classes */
+.text-rose, .text-premium { color: var(--premium) !important; }
+.bg-rose, .bg-premium { background-color: var(--premium) !important; }
+.bg-soft { background-color: var(--soft-bg); }
+
+/* Typography */
+h1, h2, h3, h4 {
+    font-weight: 800;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+}
+
+.section-padding {
+    padding: 120px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 2.8rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 6px;
+    background: var(--premium);
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Efek Zoom & 3D Profile */
+.hover-zoom {
+    transition: all 0.4s ease;
+    cursor: pointer;
+    filter: grayscale(20%);
+}
+
+.hover-zoom:hover {
+    transform: scale(1.05);
+    filter: grayscale(0%);
+}
+
+/* Timeline Sederhana (Kontras Tinggi) */
+.timeline-item-simple {
+    padding-left: 25px;
+    border-left: 4px solid #e2e8f0;
+    position: relative;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.timeline-item-simple:hover {
+    border-left: 4px solid var(--premium);
+    background: rgba(30, 41, 59, 0.03);
+}
+
+.timeline-item-simple p {
+    color: var(--text-muted);
+    font-size: 1.15rem;
+}
+
+/* 3D Card Effect (Elegant Masculine Style) */
+.card-3d {
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Shadow lebih tegas namun halus */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.card-3d:hover {
+    transform: translateY(-12px) rotateX(1deg);
+    box-shadow: 0 30px 60px rgba(30, 41, 59, 0.15);
+    border-color: var(--premium);
+}
+
+/* Media Tabs */
+.nav-pills .nav-link {
+    color: var(--text-main);
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 12px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--premium);
+    color: white;
+    box-shadow: 0 10px 20px rgba(30, 41, 59, 0.2);
+}
+
+/* Buttons (Elegan & Besar) */
+.btn-rose, .btn-premium {
+    background-color: var(--premium);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-rose:hover, .btn-premium:hover {
+    background-color: var(--accent);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(30, 41, 59, 0.3);
+}
+
+.btn-outline-rose {
+    border: 2px solid var(--premium);
+    color: var(--premium);
+    font-weight: 600;
+}
+
+.btn-outline-rose:hover {
+    background: var(--premium);
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background: radial-gradient(circle at top right, #f8fafc, #ffffff);
+    padding-top: 100px;
+}
+
+.hero-section p.lead {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+/* Dots & Icons */
+.dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    position: absolute;
+    left: -34px;
+    top: 8px;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 3px var(--premium);
+}
+
+.info-list i {
+    color: var(--premium) !important;
+    font-size: 1.8rem !important;
+}
+
+/* Form Readability */
+.form-control-lg {
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    font-size: 1.2rem;
+}
+
+.form-control-lg:focus {
+    border-color: var(--premium);
+    box-shadow: none;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #eee;
+    background: #fff;
+    font-weight: 600;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .display-3 { font-size: 2.8rem; }
+    .section-title { font-size: 2.2rem; }
+    body { font-size: 1.1rem; }
+}
+
+/* Warna Tambahan */
+:root {
+    --premium: #0f172a;
+    --accent: #334155;
+    --soft-slate: #f1f5f9;
+}
+
+/* Badge Custom */
+.badge-custom {
+    background: var(--premium);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Education Styling */
+.education-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.edu-item {
+    padding: 15px;
+    background: var(--soft-slate);
+    border-radius: 15px;
+    border-left: 5px solid var(--premium);
+}
+
+.year-badge {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--premium);
+    text-transform: uppercase;
+}
+
+/* Info Box */
+.info-item-box {
+    background: var(--soft-slate);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.info-item-box i {
+    color: var(--premium);
+    font-size: 1.5rem;
+}
+
+/* Contact Styling */
+.contact-pill {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-btn {
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: var(--premium);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-btn:hover {
+    background: var(--premium);
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Responsive Font */
+@media (max-width: 768px) {
+    .img-profile-3d {
+        transform: none;
+    }
+}
